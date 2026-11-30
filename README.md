@@ -1,25 +1,46 @@
+
 <div align="center">
 
 # 👋 Hey, I'm Yashu Yadav
 
-**BCA Cybersecurity student · Aspiring Security Professional**
+**BCA Cybersecurity Student · Aspiring Security Professional**
 
 *Learning to protect the digital world — one username at a time.*
 
-[![Portfolio](https://img.shields.io/badge/🌐-Portfolio-37e0a3?style=for-the-badge)](https://yashurao4550.github.io/Portfolio/)
+[![Portfolio](https://img.shields.io/badge/🌐-Portfolio-37e0a3?style=for-the-badge)](https://yashurao4550.github.io/DeveloperPortfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/yashurao4550)
 [![Email](https://img.shields.io/badge/✉️-Email-4d9fff?style=for-the-badge)](mailto:yashuyadav276@gmail.com)
 
 ---
 
 ## 🛡️ What I'm Learning
 
-- **Cybersecurity** — fundamentals, ethical hacking mindset
-- **Networking** — OSI model, protocols, basics
-- **Linux** — commands, getting comfortable with the terminal
-- **Web basics** — HTML, CSS, JavaScript
-- **Git & GitHub** — version control, open source workflow
+- **Cybersecurity** — fundamentals and ethical hacking
+- **Networking** — OSI model, protocols and basics
+- **Linux** — commands and shell scripting
+- **Web Development** — HTML, CSS and JavaScript
+- **Programming** — Python fundamentals
+- **Git & GitHub** — version control and collaboration
 
-Currently building this journey through my **BCA (Cybersecurity)** and **Ducat coaching**.
+## 💻 Technical Skills
+
+| Category | Skills |
+|---|---|
+| Programming | Python |
+| Web Development | HTML, CSS, JavaScript |
+| Operating Systems | Linux, Kali Linux, Ubuntu |
+| Security Tools | Nmap, Wireshark |
+| Other Tools | Git, GitHub, VS Code, WSL |
+
+## 🚀 My Projects
+
+### DeveloperPortfolio
+My personal technical portfolio documenting Linux commands, shell scripts, API exercises, resume and learning roadmap.
+
+[View DeveloperPortfolio on GitHub](https://github.com/yashurao4550/DeveloperPortfolio)
+
+### PhishGuard
+A cybersecurity learning platform prototype featuring practical labs and phishing awareness challenges.
 
 ---
 
@@ -40,3 +61,4 @@ Every expert was once a beginner. I'm documenting my growth, one commit at a tim
 **Let's connect and grow together!** 🤝
 
 </div>
+****
